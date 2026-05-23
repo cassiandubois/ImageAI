@@ -5,7 +5,6 @@
 
 An open-source python library built to empower developers to build applications and systems with self-contained Deep Learning and Computer Vision capabilities using simple and few lines of code.
  
- If you will like to sponsor this project, kindly visit the <strong>[Github sponsor page](https://github.com/sponsors/OlafenwaMoses)</strong>.
  
  
 ## ---------------------------------------------------
@@ -41,7 +40,6 @@ Visit [https://www.genxr.co/theia-engine](https://www.genxr.co/theia-engine) to 
  
 ![](logo1.png)
 
-Developed and maintained by [Moses Olafenwa](https://twitter.com/OlafenwaMoses)
 
 ---
 
@@ -262,36 +260,6 @@ Kindly follow the link below to download the publication.
 
 [https://blogs.microsoft.com/blog/2018/01/17/future-computed-artificial-intelligence-role-society](https://blogs.microsoft.com/blog/2018/01/17/future-computed-artificial-intelligence-role-society/)
 
-### Contact Developer
-<div id="contact"></div>
-
-- **Moses Olafenwa**
-    * _Email:_ guymodscientist@gmail.com
-    * _Twitter:_ [@OlafenwaMoses](https://twitter.com/OlafenwaMoses)
-    * _Medium:_ [@guymodscientist](https://medium.com/@guymodscientist)
-    * _Facebook:_ [moses.olafenwa](https://facebook.com/moses.olafenwa)
-- **John Olafenwa**
-    * _Email:_ johnolafenwa@gmail.com
-    * _Website:_ [https://john.aicommons.science](https://john.aicommons.science)
-    * _Twitter:_ [@johnolafenwa](https://twitter.com/johnolafenwa)
-    * _Medium:_ [@johnolafenwa](https://medium.com/@johnolafenwa)
-    * _Facebook:_ [olafenwajohn](https://facebook.com/olafenwajohn)
-
-
-### Citation
-<div id="citation"></div>
-
-You can cite **ImageAI** in your projects and research papers via the **BibTeX** entry below.  
-  
-```
-@misc {ImageAI,
-    author = "Moses",
-    title  = "ImageAI, an open source python library built to empower developers to build applications and systems  with self-contained Computer Vision capabilities",
-    url    = "https://github.com/OlafenwaMoses/ImageAI",
-    month  = "mar",
-    year   = "2018--"
-}
-```
 
 
 
